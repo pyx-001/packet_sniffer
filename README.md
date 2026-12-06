@@ -10,7 +10,7 @@
 5.TCP/UDP源端口、目的端口
 
 ## 环境依赖
-Ubuntu(WSL2)，libpcap
+Ubuntu(WSL2),kali,libpcap
 
 ## 编译命令
 gcc sniffer.c -o sniffer -lpcap
