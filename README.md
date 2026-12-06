@@ -1,5 +1,5 @@
 ## 基于libpcap的数据包嗅探器
-使用C语言开发，基于libpcap库实现的网络抓包工具，运行在WSL2 Ubuntu。
+使用C语言开发，基于libpcap库实现的网络抓包工具，运行在WSL2 Ubuntu，后续也在kali虚拟机上实现。
 
 ## 功能
 捕获网卡数据包，解析以太网帧、IP头、TCP/UDP/ICMP头部，输出：
